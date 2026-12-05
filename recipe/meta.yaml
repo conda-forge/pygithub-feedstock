@@ -1,5 +1,5 @@
 {% set name = "pygithub" %}
-{% set version = "2.10.0" %}
+{% set version = "2.11.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 90ff24ef1cd1bd57124c2a3869cafee9d7b066909129ecdaba2c2d1903bc118d
+  sha256: 84b8c0d7adcf3097d314f6bd1859621c24f1950199574840705fdb957ad9ca10
 
 build:
   noarch: python
